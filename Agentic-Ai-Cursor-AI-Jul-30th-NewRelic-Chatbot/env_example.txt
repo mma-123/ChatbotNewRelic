@@ -1,0 +1,7 @@
+# New Relic API Configuration
+NEW_RELIC_API_KEY=your_new_relic_api_key_here
+NEW_RELIC_ACCOUNT_ID=your_new_relic_account_id_here
+NEW_RELIC_REGION=US
+
+# OpenAI API Configuration
+OPENAI_API_KEY=your_openai_api_key_here 
